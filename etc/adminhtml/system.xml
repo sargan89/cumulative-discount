@@ -1,0 +1,54 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:Config/etc/system_file.xsd">
+    <system>
+        <section id="prostor_cumdiscount" translate="label" sortOrder="700" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Prostor Cumulative Discount</label>
+            <tab>sales</tab>
+            <resource>Prostor_CumDiscount::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>General Settings</label>
+
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enable Cumulative Discount</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+
+                <field id="api_url" translate="label" type="text" sortOrder="20" showInDefault="1" showInWebsite="1" showInStore="0">
+                    <label>Base URL</label>
+                    <comment>Example: http://test.loc/prostor_cumdiscount/loyalty/cumulative</comment>
+                </field>
+
+                <field id="token" translate="label" type="obscure" sortOrder="30" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Authorization Token</label>
+                </field>
+
+                <field id="timeout" translate="label" type="text" sortOrder="40" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>HTTP Timeout (seconds)</label>
+                </field>
+
+                <field id="ttl" translate="label" type="text" sortOrder="50" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Cache TTL (seconds)</label>
+                </field>
+            </group>
+            <group id="discount"
+                   translate="label"
+                   sortOrder="30"
+                   showInDefault="1"
+                   showInWebsite="1"
+                   showInStore="1">
+                <label>Discount Rules</label>
+
+                <field id="thresholds"
+                       translate="label"
+                       type="text"
+                       sortOrder="10"
+                       showInDefault="1"
+                       showInWebsite="1"
+                       showInStore="1">
+                    <label>Discount Thresholds</label>
+                    <comment>Format: 4000=3,8000=5 (or 4000:3,8000:5)</comment>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>

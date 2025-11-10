@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\Quote\Model\Quote\Address\TotalCollector">
+        <arguments>
+            <argument name="totals" xsi:type="array">
+                <item name="prostor_cumulative_discount" xsi:type="array">
+                    <item name="class" xsi:type="string">Prostor\CumDiscount\Model\Quote\Total\CumulativeDiscount</item>
+                    <item name="sort_order" xsi:type="string">500</item>
+                </item>
+            </argument>
+        </arguments>
+    </type>
+</config>

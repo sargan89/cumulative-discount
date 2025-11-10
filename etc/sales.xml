@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Sales:etc/sales.xsd">
+    <section name="quote">
+        <group name="totals">
+            <item name="prostor_cumulative_discount"
+                  instance="Prostor\CumDiscount\Model\Quote\Total\CumulativeDiscount"
+                  sort_order="500"/>
+        </group>
+    </section>
+</config>

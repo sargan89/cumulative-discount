@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:App/etc/config.xsd">
+    <default>
+        <prostor_cumdiscount>
+            <general>
+                <enabled>1</enabled>
+                <api_url>http://test.loc/prostor_cumdiscount/loyalty/cumulative</api_url>
+                <token>testtoken</token>
+                <timeout>5</timeout>
+                <ttl>300</ttl>
+            </general>
+            <discount>
+                <thresholds><![CDATA[4000=3,8000=5]]></thresholds>
+            </discount>
+        </prostor_cumdiscount>
+    </default>
+</config>
